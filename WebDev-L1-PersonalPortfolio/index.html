@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sonali Chakraborty | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#profile" class="logo">Sonali<span>.</span></a>
+      <nav aria-label="Portfolio Navigation">
+        <ul class="nav-list">
+          <li><a href="#profile">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Profile / Hero Section -->
+    <section id="profile" class="hero">
+      <div class="container hero-layout">
+        <div class="hero-text">
+          <span class="role-pill">Web Development Intern &amp; Computer Science Student</span>
+          <h1>Hi, I'm <span class="highlight">Sonali Chakraborty</span></h1>
+          <p class="hero-summary">
+            Passionate about crafting accessible, responsive web interfaces and solving
+            real-world problems through clean code and structured software design.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-avatar-wrap">
+          <div class="avatar-card" aria-label="Avatar placeholder for Sonali Chakraborty">
+            <div class="avatar-ring">
+              <div class="avatar-placeholder" role="img" aria-label="SC Monogram Avatar">
+                <span>SC</span>
+              </div>
+            </div>
+            <div class="avatar-caption">
+              <strong>Sonali Chakraborty</strong>
+              <span>CS Student &bull; Web Developer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section section-tinted">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">About Me</span>
+          <h2>Curious learner turning ideas into clean web experiences</h2>
+        </div>
+
+        <div class="about-card">
+          <p>
+            I am a Computer Science student and Web Development Intern with a strong foundation in
+            front-end design, programming fundamentals, and database systems. I enjoy building
+            responsive, user-friendly websites that combine clean visual structure with reliable
+            functionality. Currently, I am expanding my full-stack skills through hands-on projects
+            using HTML5, CSS3, JavaScript, Python, Java, and SQL.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Technical Skills</span>
+          <h2>Tools &amp; technologies I work with</h2>
+        </div>
+
+        <ul class="skills-grid" aria-label="Technical skills list">
+          <li class="skill-card">
+            <span class="skill-badge">Markup</span>
+            <h3>HTML5</h3>
+            <p>Semantic page structure, accessible landmarks, and clean forms.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-badge">Styling</span>
+            <h3>CSS3</h3>
+            <p>Flexbox, CSS Grid, custom properties, and responsive layouts.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-badge">Interactivity</span>
+            <h3>JavaScript</h3>
+            <p>DOM manipulation, form validation, and client-side logic.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-badge">Programming</span>
+            <h3>Python</h3>
+            <p>Scripting, data structures, problem solving, and automation.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-badge">OOP</span>
+            <h3>Java</h3>
+            <p>Object-oriented programming, core algorithms, and application logic.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-badge">Database</span>
+            <h3>SQL</h3>
+            <p>Relational schema design, queries, joins, and data management.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-badge">Version Control</span>
+            <h3>Git/GitHub</h3>
+            <p>Branching workflows, commits, pull requests, and repository hosting.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-tinted">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Featured Work</span>
+          <h2>Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-tag">HTML5 &bull; CSS3</span>
+              <h3>NovaPulse Cloud Landing Page</h3>
+              <p>
+                A responsive SaaS product landing page featuring a sticky navigation bar, hero
+                showcase, feature grid, workflow overview, and multi-column footer built with pure
+                HTML5 and CSS3.
+              </p>
+            </div>
+            <div class="project-footer">
+              <a
+                href="https://github.com/yourusername/OIBSIP"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-tag">HTML5 &bull; CSS3 &bull; JavaScript</span>
+              <h3>Precision Temperature Converter</h3>
+              <p>
+                An interactive web utility that converts temperatures across Celsius, Fahrenheit,
+                and Kelvin with strict numeric validation and absolute zero edge-case handling.
+              </p>
+            </div>
+            <div class="project-footer">
+              <a
+                href="https://github.com/yourusername/OIBSIP"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-tag">Python &bull; SQL</span>
+              <h3>Student Task &amp; Academic Tracker</h3>
+              <p>
+                A structured database-backed utility designed to organize coursework deadlines,
+                track module progress, and query study milestones using Python and SQL.
+              </p>
+            </div>
+            <div class="project-footer">
+              <a
+                href="https://github.com/yourusername/OIBSIP"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                View on GitHub &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-box">
+          <div class="section-heading contact-heading">
+            <span class="eyebrow">Contact</span>
+            <h2>Let's connect and build something great</h2>
+            <p>
+              Feel free to reach out for web development internships, collaborations, or project
+              discussions.
+            </p>
+          </div>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-label">Name</span>
+              <strong>Sonali Chakraborty</strong>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <a href="mailto:sonalchakraborty2826@gmail.com">sonalchakraborty2826@gmail.com</a>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Profiles</span>
+              <div class="social-links">
+                <a
+                  href="https://github.com/yourusername/OIBSIP"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                >
+                  GitHub
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/yourusername"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                >
+                  LinkedIn
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Sonali Chakraborty &bull; Web Development Intern &amp; CS Student</p>
+    </div>
+  </footer>
+</body>
+</html>

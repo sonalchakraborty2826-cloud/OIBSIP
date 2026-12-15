@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaPulse — Build &amp; Ship Faster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand" aria-label="NovaPulse Home">
+        <span class="brand-mark" aria-hidden="true">NP</span>
+        <span class="brand-name">NovaPulse</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#workflow">Workflow</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="btn btn-sm btn-primary nav-cta">Get Started</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Cloud Workspace Platform</span>
+          <h1>Ship modern web products without workflow friction.</h1>
+          <p class="hero-subtitle">
+            NovaPulse brings design systems, automated deployments, and real-time team
+            collaboration into one lightweight developer workspace built for speed and clarity.
+          </p>
+          <div class="hero-actions">
+            <a href="#features" class="btn btn-primary">Explore Features</a>
+            <a href="#about" class="btn btn-outline">Learn More</a>
+          </div>
+          <div class="hero-metrics" aria-label="Platform highlights">
+            <div class="metric">
+              <strong>99.98%</strong>
+              <span>Uptime SLA</span>
+            </div>
+            <div class="metric">
+              <strong>3.2x</strong>
+              <span>Faster Releases</span>
+            </div>
+            <div class="metric">
+              <strong>14k+</strong>
+              <span>Active Teams</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="preview-card">
+            <div class="preview-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="preview-title">workspace / production-deploy</span>
+            </div>
+            <div class="preview-body">
+              <div class="status-row">
+                <span class="status-pill success">Build Passed</span>
+                <span class="status-time">1.8s</span>
+              </div>
+              <div class="progress-item">
+                <div class="progress-label">
+                  <span>UI Components</span>
+                  <span>100%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill w-100"></div>
+                </div>
+              </div>
+              <div class="progress-item">
+                <div class="progress-label">
+                  <span>Accessibility Audit</span>
+                  <span>98%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill w-98"></div>
+                </div>
+              </div>
+              <div class="progress-item">
+                <div class="progress-label">
+                  <span>Edge Optimization</span>
+                  <span>95%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill w-95"></div>
+                </div>
+              </div>
+              <div class="preview-footer-box">
+                <span>Live Preview Ready</span>
+                <code>https://app.novapulse.dev</code>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Features</span>
+          <h2>Everything your product team needs to stay in flow</h2>
+          <p>
+            Thoughtfully crafted building blocks that eliminate boilerplate setup and keep
+            designers and engineers aligned.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">&#9889;</div>
+            <h3>Instant Previews</h3>
+            <p>
+              Spin up isolated preview environments for every pull request in seconds so
+              stakeholders can review changes early.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">&#9638;</div>
+            <h3>Responsive Grid Tokens</h3>
+            <p>
+              Built-in spacing, typography, and layout primitives keep interfaces consistent
+              across mobile, tablet, and desktop screens.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">&#128274;</div>
+            <h3>Zero-Config Security</h3>
+            <p>
+              Automatic SSL certificates, scoped access tokens, and continuous dependency
+              checks protect every deployment by default.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">&#9881;</div>
+            <h3>Automated Pipelines</h3>
+            <p>
+              Run linting, builds, and regression checks automatically before any code reaches
+              production.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-panel">
+          <div class="panel-badge">Built for Clarity</div>
+          <h3>Designed around calm, predictable engineering.</h3>
+          <p>
+            Modern web teams spend too much time wiring together fragmented tools. NovaPulse
+            unifies planning, design handoff, and release tracking in a single clean interface.
+          </p>
+          <ul class="check-list">
+            <li>Lightweight architecture with zero unnecessary bloat</li>
+            <li>Accessible semantic markup and high-contrast color tokens</li>
+            <li>Seamless Git integration for teams of every size</li>
+          </ul>
+        </div>
+
+        <div id="workflow" class="workflow-steps">
+          <span class="section-tag">About &amp; Workflow</span>
+          <h2>From idea to production in three focused steps</h2>
+          <div class="step-item">
+            <span class="step-number">01</span>
+            <div>
+              <h3>Connect your repository</h3>
+              <p>Link your project folder or Git branch to generate a live workspace instantly.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-number">02</span>
+            <div>
+              <h3>Customize &amp; collaborate</h3>
+              <p>Iterate on layouts, review visual diffs, and gather feedback in context.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-number">03</span>
+            <div>
+              <h3>Deploy globally</h3>
+              <p>Publish static or dynamic builds with one click and monitor real-time health.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+      <div class="container cta-box">
+        <div>
+          <h2>Ready to streamline your next launch?</h2>
+          <p>Start building with clean layouts, reliable workflows, and zero setup overhead.</p>
+        </div>
+        <a href="#contact" class="btn btn-light">Request Early Access</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="brand footer-logo">
+          <span class="brand-mark" aria-hidden="true">NP</span>
+          <span class="brand-name">NovaPulse</span>
+        </a>
+        <p>
+          A clean, responsive landing page built with semantic HTML5 and modern CSS3 Flexbox
+          &amp; Grid.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#workflow">Workflow</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact &amp; Socials</h3>
+        <ul>
+          <li><a href="mailto:hello@novapulse.dev">hello@novapulse.dev</a></li>
+          <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer">X (Twitter)</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 NovaPulse. Oasis Infobyte Web Development Level 1 — Task 1.</p>
+    </div>
+  </footer>
+</body>
+</html>

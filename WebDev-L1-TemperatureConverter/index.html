@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temperature Converter | OIBSIP Task 3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="converter-card" aria-labelledby="converter-title">
+      <header class="card-header">
+        <span class="pill">OIBSIP &bull; Level 1 Task 3</span>
+        <h1 id="converter-title">Temperature Converter</h1>
+        <p class="subtitle">
+          Convert temperatures accurately between Celsius, Fahrenheit, and Kelvin.
+        </p>
+      </header>
+
+      <form id="converter-form" class="converter-form" novalidate>
+        <div class="field-group">
+          <label for="temp-input" class="field-label">Enter Temperature</label>
+          <input
+            type="text"
+            id="temp-input"
+            name="temperature"
+            inputmode="decimal"
+            autocomplete="off"
+            placeholder="e.g., 25 or -40.5"
+            aria-describedby="error-message"
+          />
+        </div>
+
+        <fieldset class="field-group unit-fieldset">
+          <legend class="field-label">Select Input Unit</legend>
+          <div class="unit-selector">
+            <label class="unit-option">
+              <input type="radio" name="unit" value="celsius" checked />
+              <span>Celsius (&deg;C)</span>
+            </label>
+            <label class="unit-option">
+              <input type="radio" name="unit" value="fahrenheit" />
+              <span>Fahrenheit (&deg;F)</span>
+            </label>
+            <label class="unit-option">
+              <input type="radio" name="unit" value="kelvin" />
+              <span>Kelvin (K)</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <p id="error-message" class="error-message" role="alert" aria-live="polite" hidden></p>
+
+        <button type="submit" id="convert-btn" class="convert-btn">Convert Temperature</button>
+      </form>
+
+      <section
+        id="result-area"
+        class="result-area"
+        aria-live="polite"
+        aria-label="Conversion Results"
+        hidden
+      >
+        <div class="result-header">
+          <span>Converted Values</span>
+          <span id="input-summary" class="input-summary"></span>
+        </div>
+        <div id="results-grid" class="results-grid"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
